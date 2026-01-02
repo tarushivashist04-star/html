@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Forms</title>
+        <style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #eef2f7;
+    }
+
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+    }
+
+    form {
+        width: 450px;
+        margin: auto;
+        background-color: #ffffff;
+        padding: 20px 25px;
+        border-radius: 10px;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    div {
+        margin-bottom: 10px;
+    }
+
+    lable {
+        font-weight: bold;
+        color: #34495e;
+        display: inline-block;
+        width: 120px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="date"],
+    select {
+        width: 220px;
+        padding: 6px;
+        border-radius: 5px;
+        border: 1px solid #bbb;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+        margin-left: 10px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+        padding: 8px 15px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    input[type="submit"] {
+        background-color: #3498db;
+        color: white;
+    }
+
+    input[type="reset"] {
+        background-color: #e74c3c;
+        color: white;
+        margin-left: 10px;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #2980b9;
+    }
+
+    input[type="reset"]:hover {
+        background-color: #c0392b;
+    }
+</style>
+
+      
+
+    </head>
+
+    <body>
+        <h1>Forms in html</h1>
+        <form action="/sumit.php">
+            <div>
+                <lable for="fname">First Name</lable>
+                <input type="text" name="fname">
+            </div>
+            
+            <br>
+
+            <div>
+                <lable for="lname">Last Name</lable>
+                <input type="text" name="lname">
+            </div>
+             
+            <br>
+            
+            <div>
+                <lable for="dob">Date of Birth</lable>
+                <input type="date" name="dob" min="1990-01-01" max="2025-12-31">
+
+            </div>
+
+            <br>
+           
+            <div>
+                <lable for="rollno">Rollno</lable>
+                <input type="number" name="rollno">
+            </div>
+
+            <br>
+
+            <div>
+                <lable for="contact">Contact</lable>
+                <input type="number" name="number" min="1" max="10">
+            </div>
+
+            <br>
+
+            <div>
+                <lable for="section">section</lable>
+                <input type="text" name="section">
+            </div>
+            <br>
+
+        <lable for="degree">Degree</lable>
+            <select name="degree">
+            <option>BTech</option>
+            <option>BSc</option>
+            <option>BCA</option>
+            <option>MTech</option>
+
+        </select>
+
+        <br><br>
+        <lable for="year">Year</lable>
+        <select name="year">
+            <option>1st</option>
+            <option>2nd</option>
+            <option>3rd</option>
+            <option>4th</option>
+        </select><br><br>
+
+
+            <br><br>
+
+            <lable for="gender">gender</lable>
+            <input type="radio" name="gender" value="male"> Male
+
+            <br>
+
+            <lable for="gender">gender</lable>
+            <input type="radio" name="gender" value="female"> Female
+
+        <br><br>
+        <lable for="hobby">hobby</lable>
+        <input type="checkbox" name="hobby" value="reading"> Reading
+
+         <br>
+
+        <lable for="hobby">hobby</lable>
+        <input type="checkbox" name="hobby" value="sports"> Sports
+
+         <br>
+
+        <lable for="hobby">hobby</lable>
+        <input type="checkbox" name="hobby" value="music"> Music
+
+
+        <br>
+        
+        <lable for="submit">Submit</lable>
+        <input type="submit" value="Submit">
+
+        <lable for="exit">Exit</lable>
+        <input type="reset" value="Exit">
+            
+        </form>
+
+        
+    </body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon UI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #e3e6e6;
+        }
+
+        
+        header {
+            background-color: #131921;
+            color: white;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff9900;
+        }
+
+        .search-box {
+            width: 50%;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 4px;
+            border: none;
+            outline: none;
+        }
+
+        .nav-links span {
+            margin-left: 20px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        
+        .banner {
+            background-color: #37475a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            font-size: 16px;
+            margin: 10px 0;
+        }
+
+        .card button {
+            background-color: #ffd814;
+            border: none;
+            padding: 8px;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .card button:hover {
+            background-color: #f7ca00;
+        }
+        footer {
+    background-color: #c2b71e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.explore-more{
+    background:#fff;
+    margin:30px 20px;
+    padding:40px;
+    text-align:center;
+    border-radius:6px;
+}
+
+.explore-more h2{
+    margin-bottom:10px;
+    font-size:24px;
+}
+
+.explore-more p{
+    color:#555;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+.explore-more button{
+    background:#ffd814;
+    border:none;
+    padding:12px 30px;
+    font-size:14px;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+.explore-more button:hover{
+    background:#f7ca00;
+}
+
+    </style>
+</head>
+
+<body>
+
+    
+    <header>
+        <div class="logo">amazon</div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search Amazon">
+        </div>
+
+        <div class="nav-links">
+            <span>Hello</span>
+            <span> Sign in</span>
+            <span>Returns & Orders</span>
+            <span>Cart</span>
+        </div>
+    </header>
+
+    
+    <div class="banner">
+        You are on amazon.com. Shop on Amazon India for local deuuuuliveries.
+    </div>
+
+    
+    <section class="products">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq-aO2i8OkX6DD3YUpkrg57eRMMYhsJwR9uA&s" alt="Laptop">
+            <h3>Laptops</h3>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i.pcmag.com/imagery/reviews/00oDFKYYhxbfUwJwfUwqNhm-1.fit_lim.size_480x280.v1758045111.jpg" alt="Smartphones">
+            <h3>Smartphones</h3>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://www.designinfo.in/wp-content/uploads/2024/10/Apple-AirPods-Max-Wireless-Over-Ear-Closed-Back-Headphones-Purple-USB-C-3-485x485-optimized.webp" alt="Headphones" width="200" height="150">
+             <h3>Headphones</h3>
+             <button>Add to cart</button>
+             </div>
+        <div class="card">
+            <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/8d73cd25-91cc-48fe-9514-7a41daccb7ef/NIKE+VOMERO+PLUS.png" alt="Shoes">
+            <h3>Shoes</h3>
+            <button>Add to Cart</button>
+        </div>
+    </section>
+    
+<div class="explore-more">
+    <h2>Explore more from Amazon</h2>
+    <p>Discover exciting deals, top brands, and exclusive offers just for you.</p>
+    <button>Explore More</button>
+</div>
+
+
+    <footer>
+         Copyright Amazon all right reserved
+    </footer>
+
+    
+
+</body>
+</html>

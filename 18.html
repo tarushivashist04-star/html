@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tables-HTML</title>
+        <style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #e8f0fe;   /* light blue background */
+    }
+
+    h1 {
+        text-align: center;
+        color: #2c3e50;             /* dark blue heading */
+    }
+
+    table {
+        width: 70%;
+        margin: auto;
+        border-collapse: collapse;
+        background-color: #ffffff; /* white table */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+        border: 2px solid #34495e; /* dark border */
+        padding: 12px;
+        text-align: center;
+    }
+
+    thead th {
+        background-color: #1abc9c; /* teal header */
+        color: #ffffff;
+        font-size: 16px;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #f9f9f9; /* light grey rows */
+    }
+
+    tbody tr:nth-child(odd) {
+        background-color: #ecf6ff; /* light blue rows */
+    }
+
+    tbody tr:hover {
+        background-color: #ffeaa7; /* yellow hover */
+        cursor: pointer;
+    }
+</style>
+
+
+    </head>
+<body>
+<h1>Tables</h1>
+<table>
+    <!--head of the table-->
+    <theader>
+    <tr>
+        <th>Name</th>
+        <th>Rollno</th>
+        <th>Class</th>
+        <th>Year</th>
+    </tr>
+     
+
+    </theader>
+
+    <!--body of the table-->
+
+    <tbody>
+<tr>
+        <td>Sam</td>
+        <td>410</td>
+        <td>BTech</td>
+        <td>1st</td>
+    </tr>
+     <tr>
+        <td>Arsh</td>
+        <td>458</td>
+        <td>BTech</td>
+        <td>1st</td>
+    </tr>
+     <tr>
+        <td>Harry</td>
+        <td>432</td>
+        <td>BTech</td>
+        <td>1st</td>
+    </tr>
+     <tr>
+        <td>Sam</td>
+        <td>345</td>
+        <td>BTech</td>  
+        <td>1st</td>
+    </tr>
+    <tr>
+        <td colspan ="4">Thankyou</td>
+        
+    </tr>
+     
+
+    </tbody>
+</table>
+</body>
+</html>

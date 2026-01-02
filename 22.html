@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>html form to book a trip to dubai</title>
+       <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #74ebd5, #acb6e5);
+    }
+
+    form {
+        width: 420px;
+        margin: 60px auto;
+        background-color: #ffffff;
+        padding: 25px 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+
+    div {
+        margin-bottom: 12px;
+    }
+
+    lable {
+        display: block;
+        font-weight: bold;
+        color: #2c3e50;
+        margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="email"],
+    input[type="date"],
+    input[type="add"] {
+        width: 100%;
+        padding: 8px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    input::placeholder {
+        color: #999;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        padding: 10px;
+        background-color: #f39c12;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #e67e22;
+    }
+</style>
+
+    </head>
+    <body>
+
+        
+        <form>
+             <div>
+                <lable for="fname">First Name</lable>
+                <input type="text" name="fname" placeholder="Enter your first name">
+            </div>
+            
+            <br>
+
+            <div>
+                <lable for="lname">Last Name</lable>
+                <input type="text" name="lname" placeholder="Enter your last name">
+            </div>
+             
+            <br>
+            
+            <div>
+                <lable for="dob">Date of Birth</lable>
+                <input type="date" name="dob" min="1990-01-01" max="2025-12-31">
+
+            </div>
+
+            <br>
+           
+            <div>
+                <lable for="age">Age</lable>
+                <input type="number" name="age"placeholder="Enter your age">
+            </div>
+
+            <br>
+
+            <div>
+                <lable for="contactno">Contact no</lable>
+                <input type="number" name="contactno" placeholder="**********">
+            </div>
+
+
+            <br>
+             <div>
+                <lable for="email">Email</lable>
+                <input type="email" name="email" placeholder="Enter your email">
+
+            </div>
+            
+            <br>
+
+            <div>
+                <lable for="address">Address</lable>
+                <input type="add" name="address" placeholder="Enter your address">
+
+            </div>
+
+            <br>
+
+            <lable for="submit">Submit</lable>
+            <input type="submit" value="Submit">
+
+            <br>
+
+
+
+        </form>
+    </body>
+</html>

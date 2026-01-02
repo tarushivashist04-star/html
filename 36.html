@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>canvas tag use</title>
+       
+    </head>
+
+<body>
+<canvas id="myCanvas" width="300" height="200" style="border:1px solid black;"></canvas>
+
+<script>
+  const c = document.getElementById("myCanvas");
+  const ctx = c.getContext("2d");
+
+  // Rectangle
+  ctx.fillStyle = "lightblue";
+  ctx.fillRect(50, 50, 150, 100);
+
+  // Text
+  ctx.font = "20px Arial";
+  ctx.fillText("Hello Canvas", 60, 120);
+</script>
+</body>
+
+</html>
